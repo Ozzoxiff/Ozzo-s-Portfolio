@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ozzoxiff</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Press Start 2P', monospace;
+      background-color: #ef6fd3;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position:relative;
+    }
+
+    .head {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%;
+      height: 90px;
+      padding: 0 30px;
+      background-color: #e7e7e7;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      z-index: 100;
+      box-sizing: border-box;
+    }
+    .button_container {
+      display: flex;
+      justify-content: center;
+      gap: 700px;
+    }
+    .button, .button_2 {
+      background: #2e2e2e;
+      border: none;
+      color: #fff;
+      font-family: 'Press Start 2P', monospace;
+      font-size: 16px;
+      padding: 10px 20px;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.3s;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+
+    .button:hover, .button_2:hover {
+      transform: scale(0.98);
+    }
+
+    .button:active, .button_2:active {
+      transform: scale(0.9);
+    }
+    .not_button_button {
+      background-color: #2e2e2e;
+      border: none;
+      color: #fff;
+      font-family: 'Press Start 2P', monospace;
+      font-size: 16px;
+      padding: 10px 20px;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.3s;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+      margin:0 auto;
+    }
+    .not_button_button:hover {
+      transform: scale(0.98);
+    }
+    .not_button_button:active {
+      transform: scale(0.9);
+    }
+    .main-container {
+      margin-top: 150px; /* отступ ниже фиксированной шапки */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 300px; /* пространство между элементами */
+      width: 100%;
+      max-width: 1200px;
+      box-sizing: border-box;
+    }
+
+    .ozzo_box {
+      background-color: #f5f5f5;
+      padding: 20px 40px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      border-radius: 5px;
+      width: 400px;
+      height: 180px;
+      color: #2e2e2e;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      box-sizing: border-box;
+      z-index: 10;
+      position: relative;
+      position:absolute;
+      top:250px;
+    }
+
+    .ozzo_box h1 {
+      margin: 0 0 10px 0;
+      font-size: 1.2rem;
+      line-height: 1.2;
+    }
+
+    .ozzo_box p {
+      margin: 0;
+      font-size: 0.8rem;
+    }
+
+    .capybara, .capybara_2 {
+      width: 800px;
+      height: auto;
+      z-index: 1;
+      user-select: none;
+      pointer-events: none;
+      
+    }
+    .bara_gif {
+      position: absolute;
+      top: 1050px;
+      transform: translateX(500px);
+    }
+    .button_clac {
+      font-family: 'Press Start 2P', monospace;
+      background-color:#2e2e2e;
+    }
+.parent {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  /* убираем height */
+  padding-bottom: 0;
+  position: relative; /* если понадобится */
+}
+
+.text_my_skills {
+  transform: translateX(-500px);
+  margin-top: 400px;
+  width: 650px;
+  height: 800px;
+  color: rgb(255, 255, 255);
+  background-color: #2e2e2e;
+  padding: 10px 20px;
+  box-shadow: 0 4px 22px rgba(0, 0, 0, 0.3);
+}
+.void_text {
+  margin-bottom: 120px;
+}
+.void {
+  width: 100%;
+  height: 90px;
+}
+.capy-stairs {
+  position: absolute; /* не зависит от других блоков */
+  top: 350px;         /* отступ сверху страницы */
+  left: 50%;
+  transform: translateX(450px); /* ровно по центру */
+}
+
+.capy-stairs img {
+  position: relative;
+  width: 200px; /* подгони под себя */
+  height: auto;
+}
+
+.capy-stairs img:nth-child(1) { top: 0px; left: 0px; }
+.capy-stairs img:nth-child(2) { top: 20px; left: 40px; }
+.capy-stairs img:nth-child(3) { top: 40px; left: 80px; }
+.capy-stairs img:nth-child(4) { top: 60px; left: 120px; }
+.capy-stairs img:nth-child(5) { top: 80px; left: 160px; }
+.capy-stairs img:nth-child(6) { top: 100px; left: 200px; }
+.brigde {
+  background-color: #e7e7e7;
+  width: 500px;
+  height: 50px;
+  color: #2e2e2e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px auto;
+  border-radius: 5px;
+  box-shadow: 0 4px 10px rgba(255, 0, 242, 0.3);
+}
+.brigde_2{
+  background-color: #e7e7e7;
+  width: 500px;
+  height: 50px;
+  color: #2e2e2e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px auto;
+  border-radius: 5px;
+  box-shadow: 0 4px 10px rgba(255, 0, 242, 0.3);
+}
+.brigde_3 {
+  background-color: #e7e7e7;
+  width: 500px;
+  height: 50px;
+  color: #2e2e2e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px auto;
+  border-radius: 5px;
+  box-shadow: 0 4px 10px rgba(255, 0, 242, 0.3);
+}
+.brigde p {
+  margin: 0;
+}
+.golden_bara, .always_dancing_bara, .diamond_bara, .big_bara, .apple_bara, .scary_bara {
+  width: 300px;
+  height: auto;
+  margin-top: 250px;
+  transition: background 0.3s, transform 0.3s;
+  animation: pulseLevitate 3s infinite ease-in-out;
+}
+.golden_bara:hover, .always_dancing_bara:hover, .diamond_bara:hover, .big_bara:hover, .apple_bara:hover, .scary_bara:hover {
+  transform: scale(0.98);
+}
+.golden_bara:active, .always_dancing_bara:active, .diamond_bara:active, .big_bara:active, .apple_bara:active, .scary_bara:active {
+  transform: scale(0.9);
+}
+.baras {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.text_baras {
+  color:#2e2e2e;
+  font-family: 'Press Start 2P', monospace;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: 170px;
+}
+.bebros_container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  font-family: 'Press Start 2P', monospace;
+  margin: 0 auto;
+  
+}
+.bebros {
+  color: #e7e7e7;
+  background-color: #2e2e2e;
+  width: 550px;
+  height: 500px;
+  margin-left: 50px;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.3);
+}
+.bebros a {
+  color:#e7e7e7;
+}
+.bebros h1, h2, h3, p {
+  margin-left: 20px;
+}
+.bebros a {
+  margin-left: 3px;
+}
+.big_button {
+  background-color: #e7e7e7 ;
+  width: 550px;
+  height: 500px;
+  color: #2e2e2e;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.3);
+  margin-right: 50px;
+  font-family: 'Press Start 2P', monospace;
+  transition: background 0.3s, transform 0.3s;
+}
+.big_button:hover {
+  transform: scale(0.98);
+}
+.big_button:active {
+  transform: scale(0.98);
+}
+@keyframes pulseLevitate {
+  0%   { transform: scale(1) translateY(0); }
+  25%  { transform: scale(1.05) translateY(-25px); }
+  50%  { transform: scale(1) translateY(-50px); }
+  75%  { transform: scale(1.05) translateY(-25px); }
+  100% { transform: scale(1) translateY(0); }
+}
+.text_new {
+  border-radius: 5px;
+  color:#e7e7e7;
+  width: 500px;
+  height: 150px;
+  background-color: #2e2e2e;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.3);
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+}
+.text_new h4 {
+  margin: 0 auto;
+  margin-left: 20px;
+}
+  </style>
+</head>
+<body>
+  <div class="head">
+    <div class="button_container"> 
+      <button class="button">Це кнопка</button>
+      <button class="not_button_button" id="nbb">Це вже не кнопка</button>
+      <button class="button_2">Це ще кнопка</button>
+    </div>
+  </div>
+  <div class="ozzo_box">
+      
+      <h1>Привіт!</h1>
+      <h1>Я - Ozzoxiff</h1>
+      <p>Я початківець веб-розробник</p>
+  </div>
+  <div class="main-container">
+    <img src="IMG_0074.PNG" alt="Capybara Left" class="capybara" />
+    <img src="IMG_0073.PNG" alt="Capybara Right" class="capybara_2" />
+  </div>
+  <div class="brigde"><h3>ᐯᐯᐯ</h3></div>
+  <div class="text_new">
+    <h3>Це моя особиста коллекція летючих капібар,прошу любити, цінувати та поважати</h3>
+  </div>
+  <div class="baras">
+    <img src="sprite_0.png" class="golden_bara">
+    <img src="sprite_1.png" class="scary_bara">
+    <img src="sprite_2.png" class="apple_bara">
+    <img src="sprite_3.png" class="diamond_bara">
+    <img src="sprite_4.png" class="big_bara">
+    <img src="gifbara.gif" class="always_dancing_bara">
+  </div>
+  <div class="text_baras">
+      <h4>golden_bara</h4>
+      <h4>weird_bara</h4>
+      <h4>apple_bara</h4>
+      <h4>diamond_bara</h4>
+      <h4>big_bara</h4>
+      <h4>dancing_bara</h4>
+    </div>
+  <div class="void"></div>
+  <div class="brigde_2"><h3>ᐯᐯᐯ</h3></div>
+  <div>
+    <div class="parent">
+  <div class="capy-stairs">
+      <img src="gifbara.gif">
+      <img src="gifbara.gif">
+      <img src="gifbara.gif">
+      <img src="gifbara.gif">
+    </div>
+  </div>
+  <div class="text_wrapper">
+    <div class="text_my_skills">
+      <h1>Мої навички:</h1>
+      <p>HTML5, CSS3, JavaScript (ES6+) < </p>
+      </p>
+      <p>
+        Основи UX/UI дизайну <
+      </p>
+      <p>Верстка адаптивних сайтів < </p>
+      <p>Робота з Git/Github Pages < </p>
+      <p class="void_text"></p>
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣸⣬⠷⣶⡖⠲⡄⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⣠⠶⠋⠁⠀⠸⣿⡀⠀⡁⠈⠙⠢⠤⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⢠⠞⠁⠀⠀⠀⠀⠀⠉⠣⠬⢧⠀⠀⠀⠀⠈⠻⣤⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⢀⡴⠃⠀⠀⢠⣴⣿⡿⠀⠀⠀⠐⠋⠀⠀⠀⠀⠀⠀⠘⠿⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⢀⡴⠋⠀⠀⠀⠀⠈⠉⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠙⠒⠒⠓⠛⠓⠶⠶⢄⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⢠⠎⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠙⠦⣀⠀⠀⠀⠀⠀⠀⠀⠀
+⡞⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⢷⡄⠀⠀⠀⠀⠀⠀
+⢻⣇⣹⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⢦⡀⠀⠀⠀⠀
+⠀⠻⣟⠋⠀⠀⠀⠀⠀⣀⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠻⣄⠀⠀⠀
+⠀⠀⠀⠉⠓⠒⠊⠉⠉⢸⡙⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠀⠀⠀⠘⣆⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣱⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣿⠀⠀⠀⠀⢻⡄⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠟⣧⡀⠀⠀⢀⡄⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡿⠇⠀⠀⠀⠀⠀⠀⢣⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠠⡧⢿⡀⠚⠿⢻⡆⠀⠀⠀⠀⠀⢠⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⡇⠀⠀⠀⠀⠀⠀⠀⠘⡆
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⣿⠀⠀⠈⢹⡀⠀⠀⠀⠀⣾⡆⠀⠀⠀⠀⠀⠀⠀⠀⠾⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⡇
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠨⢷⣾⠀⠸⡷⠀⠀⠀⠘⡿⠂⠀⠀⠀⢀⡴⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⡇
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡄⠳⢼⣧⡀⠀⠀⢶⡼⠦⠀⠀⠀⡞⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⠃
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡇⠀⡎⣽⠿⣦⣽⣷⠿⠒⠀⠀⠀⣇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣸⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣸⠁⣴⠃⡿⠀⠀⢠⠆⠢⡀⠀⠀⠀⠈⢧⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⠇⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣠⣠⠏⠀⣸⢰⡇⠀⢠⠏⠀⠀⠘⢦⣀⣀⠀⢀⠙⢧⡀⠀⠀⠀⠀⠀⠀⠀⠀⡰⠁⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠾⠿⢯⣤⣆⣤⣯⠼⠀⠀⢸⠀⠀⠀⠀⠀⣉⠭⠿⠛⠛⠚⠟⡇⠀⠀⣀⠀⢀⡤⠊⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠀⢸⣷⣶⣤⣦⡼⠀⠀⠀⣴⣯⠇⡀⣀⣀⠤⠤⠖⠁⠐⠚⠛⠉⠁⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣛⠁⢋⡀⠀⠀⠀⠀⣛⣛⠋⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+      </p>
+    </div>
+  </div>
+</div>
+<div class="void"></div>
+<div class="brigde_2"><h3>ᐯᐯᐯ</h3></div>
+<div class="void"></div>
+<div class="bebros_container">
+  <div class="bebros">
+    <h2>Контактна інформація < </h2>
+    <p><a href="https://t.me/ponkarguy">https://t.me/ponkarguy</a></p>
+    <p>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣤⣴⣾⣿⣿⣿⡄
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⣴⣶⣿⣿⡿⠿⠛⢙⣿⣿⠃
+⠀⠀⠀⠀⠀⠀⠀⠀⢀⣀⣤⣶⣾⣿⣿⠿⠛⠋⠁⠀⠀⠀⣸⣿⣿⠀
+⠀⠀⠀⠀⣀⣤⣴⣾⣿⣿⡿⠟⠛⠉⠀⠀⣠⣤⠞⠁⠀⠀⣿⣿⡇⠀
+⠀⣴⣾⣿⣿⡿⠿⠛⠉⠀⠀⠀⢀⣠⣶⣿⠟⠁⠀⠀⠀⢸⣿⣿⠀⠀
+⠸⣿⣿⣿⣧⣄⣀⠀⠀⣀⣴⣾⣿⣿⠟⠁⠀⠀⠀⠀⠀⣼⣿⡿⠀⠀
+⠀⠈⠙⠻⠿⣿⣿⣿⣿⣿⣿⣿⣿⠟⠁⠀⠀⠀⠀⠀⠀⢠⣿⣿⠇⠀⠀
+⠀⠀⠀⠀⠀⠀⠘⣿⣿⣿⣿⡇⠀⣀⣄⡀⠀⠀⠀⠀⢸⣿⣿⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠸⣿⣿⣿⣠⣾⣿⣿⣿⣦⡀⠀⠀⣿⣿⡏⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⢿⣿⣿⣿⡿⠋⠈⠻⣿⣿⣦⣸⣿⣿⠁⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⠛⠁⠀⠀⠀⠀⠈⠻⣿⣿⣿⠏⠀⠀⠀⠀</p>
+  </div>
+  <button class="big_button">
+    <p>Це дуже велика кнопка тому що мені було потрібно</p>
+    <p>зайняти це місце чимось так що уявіть що вона має</p>
+    <p>якийсь сенс</p>
+  </button>
+</div>
+<div id="finalScreen" style="
+  display:none;
+  position:fixed;
+  top:0; left:0;
+  width:100%;
+  height:100%;
+  background-color: rgba(0,0,0,0.9);
+  color: white;
+  font-family: 'Press Start 2P', monospace;
+  z-index: 9999;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+">
+  <h3>Це ж легендарна необара!</h3>
+  <h3>Не така вона вже й фіолетова як про неї кажуть</h3>
+  <div style="position: relative;">
+    <img src="gifbara.png" style="width:300px;">
+</div>
+</div>
+<div>
+
+</div>
+<script>
+  let clickCount = 0;
+  const button = document.getElementById('nbb');
+  const finalScreen = document.getElementById('finalScreen'); 
+  button.addEventListener('click', () => {
+    clickCount++;
+    console.log("Кликов:", clickCount);
+    if (clickCount === 1) {
+      alert("Гей, тобі хтось казав що це кнопка?");
+    }
+    else if (clickCount === 2) {
+      alert("Слухай, я не шуткую")
+    }
+    else if (clickCount === 3) {
+      alert("Припини це")
+    }
+    else if (clickCount === 4) {
+      alert("Скільки можна?")
+    }
+    else if (clickCount === 5) {
+      alert("Яка ж несподіванка...")
+    }
+    else if (clickCount === 6) {
+      alert("Ти справді хочеш дізнатися?")
+    }
+    else if (clickCount === 7) {
+      alert("Ти справді хочеш дізнатися що станеться?")
+    }
+    else if (clickCount === 8) {
+      alert("Я би на твоєму місці не став цього робити")
+    }
+      else if (clickCount === 9) {
+    finalScreen.style.display = "flex";
+    document.querySelectorAll('button').forEach(btn => btn.disabled = true);
+  }
+  });
+</script>
+<div class="void"></div>
+</body>
+</html>
